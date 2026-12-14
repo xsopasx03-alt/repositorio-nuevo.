@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>No estás solo/a · Ayuda psicológica gratuita</title>
+<meta name="claude:search" content="Página informativa en español con teléfonos gratuitos de ayuda psicológica y prevención del suicidio por país, ejercicios de respiración y calma, señales de alerta, cómo ayudar a otra persona y un código QR para compartirla. Estilo suave y tranquilo, pensada para abrirse desde el móvil.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f4f8f6;--card:#fff;--tx:#1f2d2a;--mu:#5b6b67;--ac:#2f8f7b;--ac2:#e6f4f0;--al:#c0392b;--bd:#d9e5e1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121a18;--card:#1b2724;--tx:#e8f1ee;--mu:#9fb2ad;--ac:#5cc4ad;--ac2:#1f3631;--al:#ff7b6b;--bd:#2c3d39}}
+:root[data-theme="dark"]{--bg:#121a18;--card:#1b2724;--tx:#e8f1ee;--mu:#9fb2ad;--ac:#5cc4ad;--ac2:#1f3631;--al:#ff7b6b;--bd:#2c3d39}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:640px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:1.7rem;line-height:1.2;margin:8px 0}
+h2{font-size:1.2rem;margin:0 0 10px}
+p{margin:0 0 10px}
+.mu{color:var(--mu)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;margin:16px 0}
+.sos{border-color:var(--al);background:var(--card)}
+.sos h2{color:var(--al)}
+.btn{display:inline-block;background:var(--ac);color:#fff;text-decoration:none;border:0;border-radius:12px;padding:12px 16px;font:inherit;font-weight:600;cursor:pointer}
+.btn.al{background:var(--al)}
+select{width:100%;padding:12px;font:inherit;border-radius:12px;border:1px solid var(--bd);background:var(--card);color:var(--tx);margin-bottom:10px}
+.line{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-top:1px solid var(--bd)}
+.line:first-child{border-top:0}
+.line small{display:block;color:var(--mu)}
+.line a{white-space:nowrap}
+ul{padding-left:20px;margin:0}
+li{margin-bottom:6px}
+#circle{width:130px;height:130px;border-radius:50%;background:var(--ac2);border:3px solid var(--ac);margin:16px auto;display:flex;align-items:center;justify-content:center;font-weight:600;transition:transform 4s ease-in-out}
+.c{text-align:center}
+#qr{display:inline-block;padding:12px;background:#fff;border-radius:12px;margin:8px 0}
+details{border-top:1px solid var(--bd);padding:10px 0}
+summary{font-weight:600;cursor:pointer}
+footer{font-size:.85rem;color:var(--mu)}
+</style>
+</head>
+<body>
+<main>
+<p class="mu" style="margin-bottom:0">💚 Un espacio seguro</p>
+<h1>No estás solo/a. Pedir ayuda es un acto de valentía.</h1>
+<p class="mu">Aquí encontrarás teléfonos gratuitos, ejercicios para calmarte y consejos para ti o para alguien que quieres.</p>
+
+<section class="card sos">
+<h2>🚨 ¿Es una emergencia?</h2>
+<p>Si tú o alguien corre peligro inmediato, llama ya a emergencias. No esperes.</p>
+<a class="btn al" id="emer" href="tel:112">Llamar a emergencias</a>
+</section>
+
+<section class="card">
+<h2>📞 Líneas de ayuda gratuitas</h2>
+<select id="pais" aria-label="Elige tu país"></select>
+<div id="lineas"></div>
+<p class="mu" style="font-size:.85rem;margin-top:10px">Los números pueden cambiar. Si uno no responde, confirma en la web oficial de salud de tu país.</p>
+</section>
+
+<section class="card c">
+<h2>🌬️ Respira conmigo</h2>
+<p class="mu">Inhala 4 segundos, sostén 4, exhala 6. Repite varias veces.</p>
+<div id="circle">Listo/a</div>
+<button class="btn" id="go">Empezar</button>
+</section>
+
+<section class="card">
+<h2>🧭 Calma rápida: técnica 5-4-3-2-1</h2>
+<p>Cuando la ansiedad te desborde, mira a tu alrededor y nombra:</p>
+<ul>
+<li><b>5</b> cosas que ves</li>
+<li><b>4</b> cosas que puedes tocar</li>
+<li><b>3</b> sonidos que oyes</li>
+<li><b>2</b> olores que percibes</li>
+<li><b>1</b> cosa que puedes saborear</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>⚠️ Señales de que necesitas apoyo</h2>
+<ul>
+<li>Tristeza o vacío que dura semanas</li>
+<li>Pérdida de interés en lo que antes disfrutabas</li>
+<li>Cambios fuertes en el sueño o el apetito</li>
+<li>Aislarte de las personas que quieres</li>
+<li>Sentir que eres una carga o pensar en hacerte daño</li>
+</ul>
+<p class="mu" style="margin-top:10px">Tener varias de estas señales no es debilidad: es información. Habla con alguien.</p>
+</section>
+
+<section class="card">
+<h2>🤝 Cómo ayudar a alguien</h2>
+<details open><summary>Qué sí hacer</summary>
+<ul><li>Escucha sin juzgar ni minimizar</li><li>Pregunta con cariño y de forma directa cómo está</li><li>Acompáñalo/a a buscar ayuda profesional</li><li>Mantente en contacto</li></ul></details>
+<details><summary>Qué evitar</summary>
+<ul><li>Frases como “échale ganas” o “otros están peor”</li><li>Prometer guardar en secreto un riesgo de vida</li><li>Dejar sola a la persona si hay peligro inmediato</li></ul></details>
+</section>
+
+<section class="card">
+<h2>🌱 Hábitos que ayudan</h2>
+<ul>
+<li>Dormir a horas regulares</li>
+<li>Moverte un poco cada día, aunque sea caminar</li>
+<li>Hablar con una persona de confianza</li>
+<li>Reducir alcohol y redes sociales si te afectan</li>
+<li>Pedir cita con un profesional de salud mental</li>
+</ul>
+</section>
+
+<section class="card c">
+<h2>📲 Comparte esta página</h2>
+<p class="mu">Escanea el código con la cámara del celular. Puedes imprimirlo y pegarlo en tu escuela, trabajo o comunidad.</p>
+<div id="qr"></div>
+<p class="mu" style="font-size:.85rem" id="url"></p>
+</section>
+
+<footer>Esta página es informativa y no sustituye la atención de un profesional de salud mental.</footer>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+var D={
+"España":{e:"112",l:[["024","Línea de atención a la conducta suicida","24 h, gratuita"],["717003717","Teléfono de la Esperanza","Apoyo emocional"]]},
+"México":{e:"911",l:[["8009112000","Línea de la Vida","24 h, gratuita"],["5552598121","SAPTEL","Apoyo en crisis emocional"]]},
+"Argentina":{e:"911",l:[["135","Centro de Asistencia al Suicida","Gratuita desde CABA y GBA"],["141","SEDRONAR","Consumo de sustancias"]]},
+"Colombia":{e:"123",l:[["106","Línea 106 (Bogotá)","Salud mental, gratuita"],["192","Línea 192, opción 4","Salud mental nacional"]]},
+"Chile":{e:"133",l:[["*4141","Prevención del suicidio (MINSAL)","Desde celular, gratuita"],["6003607777","Salud Responde","Orientación en salud"]]},
+"Perú":{e:"105",l:[["113","Línea 113, opción 5","Salud mental (MINSA)"],["100","Línea 100","Violencia familiar y sexual"]]},
+"Ecuador":{e:"911",l:[["171","Línea 171, opción 6","Salud mental"]]},
+"Estados Unidos":{e:"911",l:[["988","Línea 988 (marca 2 para español)","Crisis y suicidio, 24 h"]]}
+};
+var s=document.getElementById("pais"),o="";
+for(var k in D)o+="<option>"+k+"</option>";
+s.innerHTML=o;
+function show(){
+var d=D[s.value],h="";
+d.l.forEach(function(x){h+='<div class="line"><div><b>'+x[1]+'</b><small>'+x[0]+' · '+x[2]+'</small></div><a class="btn" href="tel:'+x[0]+'">Llamar</a></div>'});
+document.getElementById("lineas").innerHTML=h;
+var e=document.getElementById("emer");e.href="tel:"+d.e;e.textContent="Llamar a emergencias ("+d.e+")";
+}
+s.onchange=show;show();
+var on=false,t=[],c=document.getElementById("circle"),b=document.getElementById("go");
+function step(txt,sc,ms,next){c.textContent=txt;c.style.transform="scale("+sc+")";t.push(setTimeout(next,ms))}
+function cyc(){if(!on)return;
+step("Inhala",1.4,4000,function(){step("Sostén",1.4,4000,function(){step("Exhala",1,6000,cyc)})})}
+b.onclick=function(){
+if(on){on=false;t.forEach(clearTimeout);t=[];c.textContent="Listo/a";c.style.transform="scale(1)";b.textContent="Empezar"}
+else{on=true;b.textContent="Detener";cyc()}};
+try{new QRCode(document.getElementById("qr"),{text:location.href.split("#")[0],width:180,height:180});
+document.getElementById("url").textContent=location.href.split("#")[0]}catch(e){}
+</script>
+</body>
+</html>
